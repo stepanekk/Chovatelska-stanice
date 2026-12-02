@@ -1,35 +1,34 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="cs">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
+  <title>Mláďata - Treetop Sanctuary</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
-<body>
-   <div class="bg-dark text-white p-2 text-center">
+<body class="bg-light">
+
+  <div class="bg-dark text-white p-2 text-center">
     <span>Telefon: 490 420 666 | E-mail: chovlenochodbrno@gmail.com | Místo: Brno</span>
   </div>
 
+
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container">
-      <a class="navbar-brand" href="#">Treetop Sanctuary</a>
+      <a class="navbar-brand" href="index.html">Treetop Sanctuary</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mojeMenu">
         <span class="navbar-toggler-icon"></span>
       </button>
 
-      
       <div class="collapse navbar-collapse" id="mojeMenu">
         <ul class="navbar-nav ms-auto">
           <li class="nav-item">
-            <a class="nav-link" href="#uvod">Úvod</a>
+            <a class="nav-link" href="index.html">Naše zvířata</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#zvirata">Zvířata</a>
+            <a class="nav-link active" href="mladata.html">Mláďata</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#galerie">Galerie</a>
+            <a class="nav-link" href="index.html#galerie">Galerie</a>
           </li>
           <li class="nav-item">
             <a class="nav-link btn btn-warning text-dark" href="#kontakt">Objednat</a>
@@ -38,7 +37,173 @@
       </div>
     </div>
   </nav>
-  </div>
-</section>
+
+  <div class="container mt-4">
+    
+    <div class="text-center mb-4">
+      <h1>Dostupná a plánovaná mláďata</h1>
+      <p>Aktuální přehled volných jedinců a budoucích vrhů</p>
+      <hr>
+    </div>
+
+    <h2 class="mb-3">Dostupná mláďata</h2>
+    <div class="row">
+      
+
+      <div class="col-md-4 mb-3">
+        <div class="card">
+          <img src="images/images (2).jpg" class="card-img-top" alt="Mimi" height="220">
+          <div class="card-body">
+            <h4 class="card-title">Mimi</h4>
+            <p><span class="badge bg-primary">Volné</span></p>
+            <p><b>Rodiče:</b> <a href="index.html#zvirata">Bárney × Kleopatra</a><br>
+            <b>K odběru:</b> Ihned (od 15. 12. 2026)</p>
+            <p><b>Povaha:</b> Klidné a zvědavé mládě, zvyklé na ruku a krmení z misky.</p>
+            <a href="#kontakt" class="btn btn-primary w-100">Zažádat o rezervaci</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card">
+          <img src="images/lenochod.jpg" class="card-img-top" alt="Hugo" height="220">
+          <div class="card-body">
+            <h4 class="card-title">Hugo</h4>
+            <p><span class="badge bg-warning text-dark">Rezervace</span></p>
+            <p><b>Rodiče:</b> <a href="index.html#zvirata">Bárney × Kleopatra</a><br>
+            <b>K odběru:</b> Leden 2027</p>
+            <p><b>Povaha:</b> Velký spáč, nejraději visí na své oblíbené větvi po mamince.</p>
+            <button class="btn btn-secondary w-100" disabled>Rezervováno</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-4 mb-3">
+        <div class="card">
+          <img src="images/mziagi.jpg" class="card-img-top" alt="Lola" height="220">
+          <div class="card-body">
+            <h4 class="card-title">Lola</h4>
+            <p><span class="badge bg-dark">V novém domově</span></p>
+            <p><b>Rodiče:</b> <a href="index.html#zvirata">Oskar × Kleopatra</a><br>
+            <b>K odběru:</b> Odjela v říjnu 2026</p>
+            <p><b>Povaha:</b> Hravá samička, už dělá radost novým majitelům v Praze.</p>
+            <button class="btn btn-outline-dark w-100" disabled>Již v novém domově</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="my-4">
+
+    <h2 class="mb-3">Plánované vrhy</h2>
+    <div class="row">
+      
+      <div class="col-md-6 mb-3">
+        <div class="card">
+          <div class="card-body">
+            <h4 class="card-title">Vrh A – Jaro 2027</h4>
+            <p><b>Rodiče:</b> Bárney × Kleopatra</p>
+            <p><b>Předpokládaný termín:</b> Březen / Duben 2027</p>
+            <p><b>Očekávané vlastnosti:</b> Klidná a vyrovnaná povaha po otci, dobrý zdravotní základ a snadná aklimatizace.</p>
+            <a href="#kontakt" class="btn btn-dark">Přidat se na čekací listinu</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <div class="card">
+          <div class="card-body">
+            <h4 class="card-title">Vrh B – Podzim 2027</h4>
+            <p><b>Rodiče:</b> Oskar × Kleopatra</p>
+            <p><b>Předpokládaný termín:</b> Září 2027</p>
+            <p><b>Očekávané vlastnosti:</b> Aktivnější a zvědavá mláďata vhodná pro zkušenější chovatele.</p>
+            <a href="#kontakt" class="btn btn-dark">Přidat se na čekací listinu</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="my-4">
+
+    <div class="row">
+      
+      <div class="col-md-6 mb-3">
+        <h3>Co je v ceně mláděte</h3>
+        <div class="card">
+          <div class="card-body">
+            <ul class="mb-0">
+              <li><b>Čipování</b> a registrace</li>
+              <li><b>Pravidelné očkování</b> a odčervení</li>
+              <li><b>Mezinárodní pas</b> zvířete a kupní smlouva</li>
+              <li><b>Startovací balíček</b> (oblíbené krmivo, větvička z terária na zvyk)</li>
+              <li><b>Chovatelský servis</b> a poradenství po celý život</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <h3>Jak probíhá odběr (3 kroky)</h3>
+        <div class="card">
+          <div class="card-body">
+            <ol class="mb-0">
+              <li><b>Kontakt:</b> Napíšete nám e-mail nebo zavoláte, o jaké mládě máte zájem.</li>
+              <li><b>Návštěva a záloha:</b> Přijedete se na mládě podívat k nám do Brna a složíte rezervační zálohu.</li>
+              <li><b>Odběr a podpora:</b> V domluvený termín si mládě odvezete domů a my vám kdykoliv poradíme s péčí.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="my-4">
+
+    <h3 class="mb-3">Časté dotazy (FAQ)</h3>
+    <div class="accordion mb-4" id="mojeFaq">
+
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#otazka1">
+            Cena a platby
+          </button>
+        </h2>
+        <div id="otazka1" class="accordion-collapse collapse show" data-bs-parent="#mojeFaq">
+          <div class="accordion-body">
+            Cena mláděte je 35 000 Kč. Rezervační záloha činí 5 000 Kč, zbytek se doplácí při odběru v hotovosti nebo převodem.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#otazka2">
+            Doprava domů
+          </button>
+        </h2>
+        <div id="otazka2" class="accordion-collapse collapse" data-bs-parent="#mojeFaq">
+          <div class="accordion-body">
+            Preferujeme osobní odběr u nás v Brně, aby zvíře nemělo stres. Po domluvě můžeme pomoci se zajištěním přepravy.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#otazka3">
+            Výbava na první dny
+          </button>
+        </h2>
+        <div id="otazka3" class="accordion-collapse collapse" data-bs-parent="#mojeFaq">
+          <div class="accordion-body">
+            Před odběrem je nutné mít připravené prostorné terárium s větvemi, topením a vlhkoměrem. Seznam výbavy vám pošleme předem.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

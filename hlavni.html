@@ -1,13 +1,219 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="cs">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Treetop Sanctuary</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>Treetop Sanctuary – Chovatelská stanice lenochodů</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
-<body>
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+<body class="bg-light">
+
+  <div class="bg-dark text-white p-2 text-center small">
+    <span>Tel: 490 420 666 | E-mail: chovlenochodbrno@gmail.com | Brno</span>
+  </div>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Treetop Sanctuary</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mojeMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mojeMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Domů</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="zvirata.html">Naše zvířata</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="mladata.html">Mláďata</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="pece.html">O druhu a péče</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="kontakt.html">Kontakt</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="bg-white border-bottom py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-7 mb-3 mb-md-0">
+          <h1 class="display-5 fw-bold">Treetop Sanctuary</h1>
+          <p class="lead text-muted my-3">
+            Rodinná chovatelská stanice lenochodů dvouprstých v Brně – odchováváme zdravá a klidná mláďata s důrazem na přirozené prostředí.
+          </p>
+          <a href="mladata.html" class="btn btn-dark btn-lg me-2">Dostupná mláďata</a>
+          <a href="zvirata.html" class="btn btn-outline-dark btn-lg">Poznat náš chov</a>
+        </div>
+        <div class="col-md-5">
+          <img src="images/lenochod.jpg" class="img-fluid rounded border" alt="Lenochod v Treetop Sanctuary">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container my-5">
+
+    <div class="row mb-5">
+      <div class="col-md-8">
+        <h2>Krátce o nás</h2>
+        <p>
+          Chovu exotických savců se v Brně věnujeme už od roku 2018. Naším cílem není odchovávat co nejvíc mláďat, ale dát každému jedinci dostatek prostoru, klidu a správnou péči od prvního dne.
+        </p>
+        <p class="mb-0">
+          Všechna naše zvířata žijí v prostorných, vytápěných a pravidelně rosených výbězích s přírodními větvemi. Mláďata od nás odcházejí zvyklá na běžný ruch domácnosti i kontakt s chovatelem, aby pro ně přechod do nového domova nebyl stresující.
+        </p>
+      </div>
+      <div class="col-md-4 mt-3 mt-md-0">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">Proč chov od nás</h5>
+            <ul class="mb-0">
+              <li><b>8 let praxe</b> s chovem v ČR</li>
+              <li><b>Pravidelné testy</b> (parazitologie, krev, UZ)</li>
+              <li><b>Registrace CITES</b> a kompletní doklady</li>
+              <li><b>Členství</b> v klubu chovatelů exotů</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr class="my-5">
+    <div class="mb-5">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="mb-0">Aktuálně k odběru</h2>
+        <a href="mladata.html" class="btn btn-outline-dark btn-sm">Zobrazit vše</a>
+      </div>
+
+      <div class="row">
+        
+        <div class="col-md-4 mb-3">
+          <div class="card">
+            <img src="images/images (2).jpg" class="card-img-top" alt="Mimi" height="220">
+            <div class="card-body">
+              <h5 class="card-title">Mimi <span class="badge bg-primary float-end">Volné</span></h5>
+              <p class="small text-muted">Datum narození: 14. 8. 2026</p>
+              <p class="card-text">Klidné mládě po Bárneym a Kleopatře, připravené k odběru od poloviny prosince.</p>
+              <a href="mladata.html" class="btn btn-dark w-100">Detail</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card">
+            <img src="images/lenochod.jpg" class="card-img-top" alt="Hugo" height="220">
+            <div class="card-body">
+              <h5 class="card-title">Hugo <span class="badge bg-warning text-dark float-end">Rezervace</span></h5>
+              <p class="small text-muted">Datum narození: 2. 9. 2026</p>
+              <p class="card-text">Sameček se zálibou ve spaní v nejvyšších větvích. Odběr v lednu 2027.</p>
+              <a href="mladata.html" class="btn btn-dark w-100">Detail</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+          <div class="card">
+            <img src="images/mziagi.jpg" class="card-img-top" alt="Planovany vrh A" height="220">
+            <div class="card-body">
+              <h5 class="card-title">Plánovaný vrh A <span class="badge bg-secondary float-end">Čekací listina</span></h5>
+              <p class="small text-muted">Termín: Jaro 2027</p>
+              <p class="card-text">Očekávaný vrh po osvědčeném páru Bárney × Kleopatra. Přijímáme předběžné záznamy.</p>
+              <a href="mladata.html" class="btn btn-dark w-100">Detail</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <hr class="my-5">
+
+
+    <div class="mb-5">
+      <h2 class="mb-3">Zkušenosti nových majitelů</h2>
+      <div class="row">
+        
+        <div class="col-md-6 mb-3">
+          <div class="card">
+            <div class="card-body">
+              <div class="row align-items-center">
+                <div class="col-4">
+                  <img src="images/Sissy.webp" class="img-fluid rounded" alt="Lenochod Lola v novem domove">
+                </div>
+                <div class="col-8">
+                  <p class="mb-2">„Lola je u nás od podzimu a hned první týden si zvykla na nové terárium. Oceňuji hlavně to, jak nám v Brně vše vysvětlili a poradili se stavbou výběhu.“</p>
+                  <p class="small text-muted mb-0"><b>Petr M., Praha</b> (majitel samičky z vrhu 2026)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <div class="card">
+            <div class="card-body">
+              <div class="row align-items-center">
+                <div class="col-4">
+                  <img src="images/dozer.jpg" class="img-fluid rounded" alt="Lenochod na vetvi">
+                </div>
+                <div class="col-8">
+                  <p class="mb-2">„Skvělý přístup, čisté prostředí a zvíře v perfektní kondici. I půl roku po odběru nám chovatel ochotně poradil s úpravou jídelníčku.“</p>
+                  <p class="small text-muted mb-0"><b>Lucie K., Olomouc</b> (majitelka samečka z vrhu 2024)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <hr class="my-5">
+
+    <div class="card">
+      <div class="card-body p-4">
+        <div class="row">
+          
+          <div class="col-md-5 mb-3 mb-md-0">
+            <h3>Rychlý dotaz</h3>
+            <p class="text-muted">Chcete se na něco zeptat nebo si domluvit návštěvu? Napište nám rovnou tady nebo zavolejte.</p>
+            <p class="mb-1"><b>Telefon:</b> <a href="tel:490420666">490 420 666</a></p>
+            <p class="mb-3"><b>E-mail:</b> <a href="mailto:chovlenochodbrno@gmail.com">chovlenochodbrno@gmail.com</a></p>
+            <a href="kontakt.html" class="btn btn-outline-dark btn-sm">Celý kontakt a mapa</a>
+          </div>
+
+          <div class="col-md-7">
+            <form action="kontakt.html" method="get">
+              <div class="row">
+                <div class="col-md-6 mb-2">
+                  <input type="text" class="form-control" placeholder="Vaše jméno" required>
+                </div>
+                <div class="col-md-6 mb-2">
+                  <input type="email" class="form-control" placeholder="Váš e-mail" required>
+                </div>
+              </div>
+              <div class="mb-2">
+                <textarea class="form-control" rows="2" placeholder="Vaše zpráva nebo dotaz..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-dark">Odeslat dotaz</button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="bg-dark text-white text-center p-3 mt-5">
+    <p class="mb-0 small">Treetop Sanctuary Brno – 2026</p>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
